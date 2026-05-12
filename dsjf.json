@@ -1,0 +1,57 @@
+{
+  "request": {
+    "type": "City",
+    "query": "Cairo, Egypt",
+    "language": "en",
+    "unit": "m"
+  },
+  "location": {
+    "name": "Cairo",
+    "country": "Egypt",
+    "region": "Al Qahirah",
+    "lat": "30.050",
+    "lon": "31.250",
+    "timezone_id": "Africa/Cairo",
+    "localtime": "2026-05-12 14:21",
+    "localtime_epoch": 1778595660,
+    "utc_offset": "3.0"
+  },
+  "current": {
+    "observation_time": "11:21 AM",
+    "temperature": 38,
+    "weather_code": 113,
+    "weather_icons": [
+      "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0001_sunny.png"
+    ],
+    "weather_descriptions": ["Sunny"],
+    "astro": {
+      "sunrise": "05:04 AM",
+      "sunset": "06:39 PM",
+      "moonrise": "01:55 AM",
+      "moonset": "02:03 PM",
+      "moon_phase": "Waning Crescent",
+      "moon_illumination": 29
+    },
+    "air_quality": {
+      "co": "217.85",
+      "no2": "29.35",
+      "o3": "76",
+      "so2": "54.05",
+      "pm2_5": "21.75",
+      "pm10": "78.55",
+      "us-epa-index": "2",
+      "gb-defra-index": "2"
+    },
+    "wind_speed": 24,
+    "wind_degree": 246,
+    "wind_dir": "WSW",
+    "pressure": 1011,
+    "precip": 0,
+    "humidity": 9,
+    "cloudcover": 0,
+    "feelslike": 37,
+    "uv_index": 8,
+    "visibility": 6,
+    "is_day": "yes"
+  }
+}
