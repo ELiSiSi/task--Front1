@@ -1,6 +1,6 @@
 async function getdata() {
   const response = await fetch(
-    'https://pi.weatherstack.com/current?access_key=b74471c457259ebf2724897d76abfcd0&query=Cairo'
+    'https://api.weatherstack.com/current?access_key=b74471c457259ebf2724897d76abfcd0&query=Cairo'
   );
 // https://api.weatherstack.com/current?access_key=b74471c457259ebf2724897d76abfcd0&query=Cairo
   const data = await response.json();
